@@ -7,9 +7,8 @@ Advanced Data Structures and Algorithms implemented using Python.
 1. Stack
 2. Queue
 3. Linked List
-4. Recursion
-5. Factorial using Recursion
-6. Reverse Stack
+6. circular queue
+5. Reverse Stack
 
 ## Technologies Used
 
