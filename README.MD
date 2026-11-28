@@ -9,6 +9,7 @@ Advanced Data Structures and Algorithms implemented using Python.
 3. Linked List
 4. Recursion
 5. Factorial using Recursion
+6. Reverse Stack
 
 ## Technologies Used
 
